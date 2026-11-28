@@ -1,0 +1,4 @@
+websocket-client==1.8.0
+tzdata
+soco==0.32.0
+pillow
